@@ -149,9 +149,6 @@ Real-time collaborative diagramming for SysML v2, built at The Reuse Company as 
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=davra02&hide_border=true&background=0d1117&ring=22d3ee&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
 </p>
 
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=davra02&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9" />
-</p>
 
 <!-- ============ FOOTER ============ -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:1e3a8a,100:0d1117&height=110&section=footer" />
