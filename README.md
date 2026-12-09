@@ -1,5 +1,5 @@
 <!-- ============ HEADER ============ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:22d3ee&height=200&section=header&text=David%20Reyes%20Al%C3%A9s&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Backend%2C%20Infrastructure%20%26%20Applied%20AI&descSize=16&descAlignY=56&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:22d3ee&height=200&section=header&text=David%20Reyes%20Al%C3%A9s&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Backend%2C%20Infrastructure%20and%20Applied%20AI&descSize=16&descAlignY=56&animation=fadeIn" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=640&lines=Software+Engineer+%40+Liferay+(CMS+team);Java+%C2%B7+Spring+Boot+%C2%B7+NestJS+%C2%B7+PostgreSQL;Real-time+systems+and+CI%2FCD+in+production;Bringing+AI+into+reliable+software" />
@@ -59,10 +59,10 @@ Real-time collaborative modeling server for the **SysML v2** standard (my MSc th
 
 <p align="center">
   <a href="https://github.com/davra02/req-classifier">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=davra02&repo=req-classifier&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" />
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=davra02&repo=req-classifier&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" />
   </a>
   <a href="https://github.com/davra02/Whispy">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=davra02&repo=Whispy&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" />
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=davra02&repo=Whispy&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" />
   </a>
 </p>
 
@@ -101,10 +101,10 @@ Real-time collaborative diagramming for SysML v2, built at The Reuse Company as 
 
 <p align="center">
   <a href="https://github.com/davra02/n-dim_maze_planner">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=davra02&repo=n-dim_maze_planner&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" />
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=davra02&repo=n-dim_maze_planner&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" />
   </a>
   <a href="https://github.com/davra02/PokeClass">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=davra02&repo=PokeClass&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" />
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=davra02&repo=PokeClass&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" />
   </a>
 </p>
 
@@ -145,12 +145,12 @@ Real-time collaborative diagramming for SysML v2, built at The Reuse Company as 
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=davra02&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=davra02&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=davra02&hide_border=true&background=0d1117&ring=22d3ee&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davra02&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=davra02&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9" />
 </p>
 
 <!-- ============ FOOTER ============ -->
